@@ -345,8 +345,8 @@ bindsym $mod+Shift+a $exec $HOME/.config/i3/move-to-window-of-type.sh t3code nex
 bindsym $mod+$alt+a $exec $HOME/.config/i3/move-to-window-of-type.sh t3code previous
 
 # Focus telegram
-bindsym $mod+Shift+t $exec $HOME/.config/i3/move-to-window-of-type.sh telegram next
-bindsym $mod+$alt+t $exec $HOME/.config/i3/move-to-window-of-type.sh telegram previous
+bindsym $mod+Shift+t $exec $HOME/.config/i3/move-to-window-of-type.sh 'telegram|quill' next
+bindsym $mod+$alt+t $exec $HOME/.config/i3/move-to-window-of-type.sh 'telegram|quill' previous
 
 # Launch claude on scratchpad
 for_window [instance="claude.ai"] floating enable, resize set 61 ppt 62 ppt, move position center, move scratchpad
