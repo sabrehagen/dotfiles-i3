@@ -36,6 +36,9 @@ $exec i3altlayout
 # Start i3 focus last window
 $exec i3-focus-last >/dev/null 2>&1
 
+# Start clipboard manager without its window
+$exec copyq --start-server hide
+
 # Start workspace names
 $exec_always i3-workspace-names-daemon --delimiter " | "
 
