@@ -274,7 +274,7 @@ bindsym $mod+slash $exec sh $HOME/.config/i3/lockscreen.sh
 bindsym $mod+e $exec pcmanfm
 
 # Launch qhints
-bindsym $mod+period $exec qhints-rs
+bindsym --release $mod+period $exec qhints-rs
 
 # Launch x2x focus toggle
 bindsym $mod+semicolon $exec $HOME/.config/x2x/focus-toggle.sh
