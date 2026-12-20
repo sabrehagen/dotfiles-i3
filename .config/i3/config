@@ -354,7 +354,7 @@ bindsym $mod+$alt+t $exec $HOME/.config/i3/move-to-window-of-type.sh 'telegram|q
 # Launch gotop on scratchpad
 for_window [title="scratchpad_gotop"] floating enable, move scratchpad
 bindsym $mod+Shift+Escape [title="scratchpad_gotop"] scratchpad show
-$exec_always test "$DESKTOP_ENVIRONMENT_X_HEADLESS" != 1 && alacritty --title scratchpad_gotop --option window.dimensions.columns=177 --option window.dimensions.lines=47 --command tmux new-session -ADs scratchpad_gotop zsh -c "sleep 1 && tmux set-option -t scratchpad_gotop status off & gotop"
+$exec_always test ${DESKTOP_ENVIRONMENT_X_HEADLESS:-0} != 1 && alacritty --title scratchpad_gotop --option window.dimensions.columns=177 --option window.dimensions.lines=47 --command tmux new-session -ADs scratchpad_gotop zsh -c "sleep 1 && tmux set-option -t scratchpad_gotop status off & gotop"
 
 # Launch terminal on scratchpad
 for_window [title="scratchpad_terminal"] floating enable, move scratchpad
