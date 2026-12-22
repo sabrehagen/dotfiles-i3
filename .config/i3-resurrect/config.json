@@ -1,0 +1,19 @@
+{
+  "terminals": [
+    "Alacritty"
+  ],
+  "window_command_mappings": [
+    {
+      "class": "com.t3tools.T3Code",
+      "command": "t3code"
+    },
+    {
+      "class": "cursor",
+      "command": "cursor"
+    },
+    {
+      "class": "Thorium-browser",
+      "command": "thorium-browser"
+    }
+  ]
+}

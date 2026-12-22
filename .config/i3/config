@@ -27,10 +27,7 @@ gaps inner 0
 # Reload wal config
 $exec $HOME/.config/scripts/wal.sh
 
-# Restore workspace layout on startup
-$exec $HOME/.config/i3/restore-layout.sh
-
-# Start i3altlayout after workspace restore
+# Start i3altlayout
 $exec i3altlayout
 
 # Start i3 focus last window
